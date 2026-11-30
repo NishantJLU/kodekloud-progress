@@ -1,8 +1,8 @@
 {
-  "lastSyncedAt": "2026-11-30T17:47:56.224Z",
-  "totalTasksCompleted": 51,
-  "totalTasksAvailable": 300,
-  "totalPendingTasks": 249,
+  "lastSyncedAt": "2026-11-30T17:58:52.892Z",
+  "totalTasksCompleted": 52,
+  "totalTasksAvailable": 310,
+  "totalPendingTasks": 258,
   "totalLabsCompleted": 0,
   "totalQuestionsSolved": 0,
   "totalStudyMinutes": 570,
@@ -12,7 +12,7 @@
     "activeToday": true,
     "lastActiveDate": "2026-11-30"
   },
-  "activeCoursesCount": 4,
+  "activeCoursesCount": 5,
   "courses": [
     {
       "trackId": "track-100-days-of-mlops",
@@ -49,6 +49,15 @@
       "pending": 23,
       "percentage": 54,
       "folder": "Courses/100-Days-of-Cloud-AWS"
+    },
+    {
+      "trackId": "track-level-1",
+      "trackName": "Level 1",
+      "completed": 1,
+      "total": 10,
+      "pending": 9,
+      "percentage": 10,
+      "folder": "Courses/Level-1"
     }
   ]
 }
