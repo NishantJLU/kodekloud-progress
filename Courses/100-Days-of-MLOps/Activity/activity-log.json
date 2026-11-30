@@ -1,5 +1,18 @@
 [
   {
+    "id": "act-sync-track-100-days-of-mlops-23-to-24",
+    "courseId": "track-100-days-of-mlops",
+    "courseName": "100 Days of MLOps",
+    "activityType": "task",
+    "quantity": 1,
+    "observedAt": "2026-11-30T11:21:07.850Z",
+    "completedAt": "2026-11-30T11:21:07.850Z",
+    "source": "verified_platform",
+    "title": "100 Days of MLOps - 1 Task Completed",
+    "durationMinutes": 15,
+    "notes": "Verified on KodeKloud (24/100 total completed)"
+  },
+  {
     "id": "act-sync-track-100-days-of-mlops-22-to-23",
     "courseId": "track-100-days-of-mlops",
     "courseName": "100 Days of MLOps",
