@@ -12,8 +12,7 @@
 | [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/) | 24 | 100 | 76 | `███░░░░░░░░░ 24%` | 🟡 In Progress |
 | [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/) | 0 | 100 | 100 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/) | 0 | 50 | 50 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
-| [**: Create Key Pair**](./Courses/Create-Key-Pair/) | 20 | 50 | 30 | `█████░░░░░░░ 40%` | 🟡 In Progress |
-| [**100 Days of Cloud (AWS)**](./Courses/100-Days-of-Cloud-AWS/) | 20 | 50 | 30 | `█████░░░░░░░ 40%` | 🟡 In Progress |
+| [**100 Days of Cloud (AWS)**](./Courses/100-Days-of-Cloud-AWS/) | 23 | 50 | 27 | `██████░░░░░░ 46%` | 🟡 In Progress |
 
 ---
 
@@ -21,14 +20,14 @@
 
 | Metric | Stat |
 | :--- | :--- |
-| **Total Tasks Completed** | **64** / 350 (18.3%) |
-| **Total Pending Tasks** | **286** |
+| **Total Tasks Completed** | **47** / 300 (15.7%) |
+| **Total Pending Tasks** | **253** |
 | **Hands-on Labs Completed** | **0** |
 | **Lessons & Topics Completed** | **0** |
-| **Total Learning Time** | **7h 45m** |
+| **Total Learning Time** | **8h 30m** |
 | **Current Learning Streak** | **🔥 1 day** (Longest: 3 days) |
-| **Active Courses Tracked** | **5** |
-| **Last Synchronized** | `Nov 30, 10:16 PM` |
+| **Active Courses Tracked** | **4** |
+| **Last Synchronized** | `Nov 30, 10:46 PM` |
 
 ---
 
@@ -37,8 +36,7 @@
 - [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/README.md) — 24 / 100 tasks completed (24%)
 - [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/README.md) — 0 / 100 tasks completed (0%)
 - [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/README.md) — 0 / 50 tasks completed (0%)
-- [**: Create Key Pair**](./Courses/Create-Key-Pair/README.md) — 20 / 50 tasks completed (40%)
-- [**100 Days of Cloud (AWS)**](./Courses/100-Days-of-Cloud-AWS/README.md) — 20 / 50 tasks completed (40%)
+- [**100 Days of Cloud (AWS)**](./Courses/100-Days-of-Cloud-AWS/README.md) — 23 / 50 tasks completed (46%)
 
 ---
 
@@ -46,10 +44,10 @@
 
 | Date | Type | Description | Duration |
 | :--- | :---: | :--- | :---: |
+| 2026-11-30 | `TASK` | 100 Days of Cloud (AWS) - 3 Tasks Completed | 45m |
 | 2026-11-30 | `TASK` | 100 Days of Cloud (AWS) - 2 Tasks Completed | 30m |
 | 2026-11-30 | `TASK` | 100 Days of Cloud (AWS) - 2 Tasks Completed | 30m |
 | 2026-11-30 | `TASK` | 100 Days of Cloud (AWS) - 2 Tasks Completed | 30m |
-| 2026-11-30 | `TASK` | 100 Days of Cloud (AWS) - 1 Task Completed | 15m |
 | 2026-11-30 | `TASK` | 100 Days of Cloud (AWS) - 1 Task Completed | 15m |
 
 ---
@@ -94,4 +92,4 @@ kodekloud-progress/
 ```
 
 ---
-*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Nov 30, 10:16 PM*
+*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Nov 30, 10:46 PM*
