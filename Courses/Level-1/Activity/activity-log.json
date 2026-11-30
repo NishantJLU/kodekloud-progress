@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "act-sync-track-level-1-1-to-2",
+    "courseId": "track-level-1",
+    "courseName": "Level 1",
+    "activityType": "task",
+    "quantity": 1,
+    "observedAt": "2026-11-30T18:02:51.273Z",
+    "completedAt": "2026-11-30T18:02:51.273Z",
+    "source": "verified_platform",
+    "title": "Level 1 - 1 Task Completed",
+    "durationMinutes": 15,
+    "notes": "Verified on KodeKloud (2/10 total completed)"
+  }
+]
