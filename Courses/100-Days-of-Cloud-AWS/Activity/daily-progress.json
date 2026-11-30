@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-30",
+    "tasks": 2,
+    "durationMinutes": 30,
+    "activitiesCount": 1
+  },
+  {
     "date": "2026-11-17",
     "tasks": 3,
     "durationMinutes": 45,
