@@ -1,5 +1,31 @@
 [
   {
+    "id": "act-sync-track-level-1-4-to-5",
+    "courseId": "track-level-1",
+    "courseName": "Level 1",
+    "activityType": "task",
+    "quantity": 1,
+    "observedAt": "2026-12-02T04:28:11.494Z",
+    "completedAt": "2026-12-02T04:28:11.494Z",
+    "source": "verified_platform",
+    "title": "Level 1 - 1 Task Completed",
+    "durationMinutes": 15,
+    "notes": "Verified on KodeKloud (5/10 total completed)"
+  },
+  {
+    "id": "act-sync-track-level-1-2-to-4",
+    "courseId": "track-level-1",
+    "courseName": "Level 1",
+    "activityType": "task",
+    "quantity": 2,
+    "observedAt": "2026-12-01T06:50:06.897Z",
+    "completedAt": "2026-12-01T06:50:06.897Z",
+    "source": "verified_platform",
+    "title": "Level 1 - 2 Tasks Completed",
+    "durationMinutes": 30,
+    "notes": "Verified on KodeKloud (4/10 total completed)"
+  },
+  {
     "id": "act-sync-track-level-1-1-to-2",
     "courseId": "track-level-1",
     "courseName": "Level 1",
