@@ -10,9 +10,9 @@
 | Metric | Value |
 | :--- | :--- |
 | **Total Tasks** | **10** |
-| **Completed** | **2** |
-| **Pending** | **8** |
-| **Completion Rate** | `███░░░░░░░░░░░░ 20%` (20%) |
+| **Completed** | **5** |
+| **Pending** | **5** |
+| **Completion Rate** | `████████░░░░░░░ 50%` (50%) |
 
 ---
 
@@ -20,7 +20,7 @@
 
 | No. | Task | Status |
 | :---: | :--- | :---: |
-| — | *Aggregate course progress: 2 / 10 tasks completed on KodeKloud.* | 🟢 Completed |
+| — | *Aggregate course progress: 5 / 10 tasks completed on KodeKloud.* | 🟢 Completed |
 
 > *Individual task breakdowns will appear here automatically when specific task completions are recorded.*
 
@@ -28,10 +28,10 @@
 
 ### 📈 Learning Activity
 
-* **Total completed tasks**: 2
-* **Latest synchronization**: `Nov 30, 11:32 PM`
+* **Total completed tasks**: 5
+* **Latest synchronization**: `Dec 2, 9:58 AM`
 * **Daily progress**: [Activity/daily-progress.json](./Activity/daily-progress.json)
 * **Activity log**: [Activity/activity-log.json](./Activity/activity-log.json)
 
 ---
-*Generated automatically by [KodeHub](https://github.com/NishantJLU/kodehub) · Nov 30, 11:32 PM*
+*Generated automatically by [KodeHub](https://github.com/NishantJLU/kodehub) · Dec 2, 9:58 AM*
