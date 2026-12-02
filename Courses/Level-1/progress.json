@@ -3,9 +3,9 @@
   "trackId": "track-level-1",
   "trackName": "Level 1",
   "courseId": "69e09218952ee7aa93443ec3",
-  "completedTasks": 2,
+  "completedTasks": 5,
   "totalTasks": 10,
-  "pendingTasks": 8,
-  "completionPercentage": 20,
-  "lastSyncedAt": "2026-11-30T18:02:51.260Z"
+  "pendingTasks": 5,
+  "completionPercentage": 50,
+  "lastSyncedAt": "2026-12-02T04:28:11.486Z"
 }
