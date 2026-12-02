@@ -13,8 +13,7 @@
 | [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/) | 0 | 100 | 100 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/) | 0 | 50 | 50 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**100 Days of Cloud (AWS)**](./Courses/100-Days-of-Cloud-AWS/) | 27 | 50 | 23 | `██████░░░░░░ 54%` | 🟡 In Progress |
-| [**Clarify Bugs with AI**](./Courses/Clarify-Bugs-with-AI/) | 7 | 10 | 3 | `████████░░░░ 70%` | 🟡 In Progress |
-| [**Level 1**](./Courses/Level-1/) | 7 | 10 | 3 | `████████░░░░ 70%` | 🟡 In Progress |
+| [**Git**](./Courses/Git/) | 3 | 5 | 2 | `███████░░░░░ 60%` | 🟡 In Progress |
 
 ---
 
@@ -22,14 +21,14 @@
 
 | Metric | Stat |
 | :--- | :--- |
-| **Total Tasks Completed** | **65** / 320 (20.3%) |
-| **Total Pending Tasks** | **255** |
+| **Total Tasks Completed** | **54** / 305 (17.7%) |
+| **Total Pending Tasks** | **251** |
 | **Hands-on Labs Completed** | **0** |
 | **Lessons & Topics Completed** | **0** |
 | **Total Learning Time** | **11h 0m** |
 | **Current Learning Streak** | **🔥 3 days** (Longest: 3 days) |
-| **Active Courses Tracked** | **6** |
-| **Last Synchronized** | `Dec 2, 7:08 PM` |
+| **Active Courses Tracked** | **5** |
+| **Last Synchronized** | `Dec 2, 7:48 PM` |
 
 ---
 
@@ -39,8 +38,7 @@
 - [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/README.md) — 0 / 100 tasks completed (0%)
 - [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/README.md) — 0 / 50 tasks completed (0%)
 - [**100 Days of Cloud (AWS)**](./Courses/100-Days-of-Cloud-AWS/README.md) — 27 / 50 tasks completed (54%)
-- [**Clarify Bugs with AI**](./Courses/Clarify-Bugs-with-AI/README.md) — 7 / 10 tasks completed (70%)
-- [**Level 1**](./Courses/Level-1/README.md) — 7 / 10 tasks completed (70%)
+- [**Git**](./Courses/Git/README.md) — 3 / 5 tasks completed (60%)
 
 ---
 
@@ -96,4 +94,4 @@ kodekloud-progress/
 ```
 
 ---
-*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 2, 7:08 PM*
+*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 2, 7:48 PM*
