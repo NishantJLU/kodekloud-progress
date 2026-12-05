@@ -1,18 +1,18 @@
 {
-  "lastSyncedAt": "2026-12-02T14:18:57.062Z",
-  "totalTasksCompleted": 54,
-  "totalTasksAvailable": 305,
-  "totalPendingTasks": 251,
+  "lastSyncedAt": "2026-12-05T11:27:04.789Z",
+  "totalTasksCompleted": 52,
+  "totalTasksAvailable": 300,
+  "totalPendingTasks": 248,
   "totalLabsCompleted": 0,
   "totalQuestionsSolved": 0,
-  "totalStudyMinutes": 660,
+  "totalStudyMinutes": 675,
   "streak": {
-    "currentStreak": 3,
+    "currentStreak": 1,
     "longestStreak": 3,
     "activeToday": true,
-    "lastActiveDate": "2026-12-02"
+    "lastActiveDate": "2026-12-05"
   },
-  "activeCoursesCount": 5,
+  "activeCoursesCount": 4,
   "courses": [
     {
       "trackId": "track-100-days-of-mlops",
@@ -44,20 +44,11 @@
     {
       "trackId": "track-100-days-of-cloud-aws",
       "trackName": "100 Days of Cloud (AWS)",
-      "completed": 27,
+      "completed": 28,
       "total": 50,
-      "pending": 23,
-      "percentage": 54,
+      "pending": 22,
+      "percentage": 56,
       "folder": "Courses/100-Days-of-Cloud-AWS"
-    },
-    {
-      "trackId": "track-git",
-      "trackName": "Git",
-      "completed": 3,
-      "total": 5,
-      "pending": 2,
-      "percentage": 60,
-      "folder": "Courses/Git"
     }
   ]
 }
