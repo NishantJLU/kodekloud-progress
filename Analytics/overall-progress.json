@@ -1,11 +1,11 @@
 {
-  "lastSyncedAt": "2026-12-07T12:26:18.916Z",
-  "totalTasksCompleted": 56,
+  "lastSyncedAt": "2026-12-07T15:59:51.885Z",
+  "totalTasksCompleted": 61,
   "totalTasksAvailable": 300,
-  "totalPendingTasks": 244,
+  "totalPendingTasks": 239,
   "totalLabsCompleted": 0,
   "totalQuestionsSolved": 0,
-  "totalStudyMinutes": 735,
+  "totalStudyMinutes": 1005,
   "streak": {
     "currentStreak": 1,
     "longestStreak": 3,
@@ -44,10 +44,10 @@
     {
       "trackId": "track-100-days-of-cloud-aws",
       "trackName": "100 Days of Cloud (AWS)",
-      "completed": 32,
+      "completed": 37,
       "total": 50,
-      "pending": 18,
-      "percentage": 64,
+      "pending": 13,
+      "percentage": 74,
       "folder": "Courses/100-Days-of-Cloud-AWS"
     }
   ]
