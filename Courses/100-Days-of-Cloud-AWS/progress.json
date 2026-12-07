@@ -2,10 +2,12 @@
   "platform": "KodeKloud",
   "trackId": "track-100-days-of-cloud-aws",
   "trackName": "100 Days of Cloud (AWS)",
-  "courseId": "cloud-aws",
-  "completedTasks": 33,
+  "courseId": "691ac6684aa4b86f475f7d17",
+  "completedTasks": 35,
   "totalTasks": 50,
-  "pendingTasks": 17,
-  "completionPercentage": 66,
-  "lastSyncedAt": "2026-12-07T12:40:37.468Z"
+  "pendingTasks": 15,
+  "unlockedTasks": 50,
+  "lockedTasks": 0,
+  "completionPercentage": 70,
+  "lastSyncedAt": "2026-12-07T15:33:07.540Z"
 }
