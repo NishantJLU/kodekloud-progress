@@ -1,5 +1,18 @@
 [
   {
+    "id": "act-sync-track-100-days-of-cloud-aws-38-to-40",
+    "courseId": "track-100-days-of-cloud-aws",
+    "courseName": "100 Days of Cloud (AWS)",
+    "activityType": "task",
+    "quantity": 2,
+    "observedAt": "2026-12-09T04:07:39.205Z",
+    "completedAt": "2026-12-09T04:07:39.205Z",
+    "source": "verified_platform",
+    "title": "100 Days of Cloud (AWS) - 2 Tasks Completed",
+    "durationMinutes": 30,
+    "notes": "Verified on KodeKloud (40/50 total completed)"
+  },
+  {
     "id": "act-sync-track-100-days-of-cloud-aws-37-to-38",
     "courseId": "track-100-days-of-cloud-aws",
     "courseName": "100 Days of Cloud (AWS)",
