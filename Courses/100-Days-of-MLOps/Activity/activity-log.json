@@ -1,5 +1,31 @@
 [
   {
+    "id": "act-sync-track-100-days-of-mlops-25-to-26",
+    "courseId": "track-100-days-of-mlops",
+    "courseName": "100 Days of MLOps",
+    "activityType": "task",
+    "quantity": 1,
+    "observedAt": "2026-12-09T11:22:12.258Z",
+    "completedAt": "2026-12-09T11:22:12.258Z",
+    "source": "verified_platform",
+    "title": "100 Days of MLOps - 1 Task Completed",
+    "durationMinutes": 15,
+    "notes": "Verified on KodeKloud (26/100 total completed)"
+  },
+  {
+    "id": "act-sync-track-100-days-of-mlops-24-to-25",
+    "courseId": "track-100-days-of-mlops",
+    "courseName": "100 Days of MLOps",
+    "activityType": "task",
+    "quantity": 1,
+    "observedAt": "2026-12-09T11:12:07.580Z",
+    "completedAt": "2026-12-09T11:12:07.580Z",
+    "source": "verified_platform",
+    "title": "100 Days of MLOps - 1 Task Completed",
+    "durationMinutes": 15,
+    "notes": "Verified on KodeKloud (25/100 total completed)"
+  },
+  {
     "id": "act-sync-track-100-days-of-mlops-23-to-24",
     "courseId": "track-100-days-of-mlops",
     "courseName": "100 Days of MLOps",
