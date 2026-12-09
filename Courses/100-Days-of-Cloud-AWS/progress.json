@@ -3,11 +3,11 @@
   "trackId": "track-100-days-of-cloud-aws",
   "trackName": "100 Days of Cloud (AWS)",
   "courseId": "691ac6684aa4b86f475f7d17",
-  "completedTasks": 38,
+  "completedTasks": 40,
   "totalTasks": 50,
-  "pendingTasks": 12,
+  "pendingTasks": 10,
   "unlockedTasks": 50,
   "lockedTasks": 0,
-  "completionPercentage": 76,
-  "lastSyncedAt": "2026-12-09T03:54:12.415Z"
+  "completionPercentage": 80,
+  "lastSyncedAt": "2026-12-09T04:07:39.204Z"
 }
