@@ -1,5 +1,18 @@
 [
   {
+    "id": "act-sync-track-create-key-pair-33-to-43",
+    "courseId": "track-create-key-pair",
+    "courseName": ": Create Key Pair",
+    "activityType": "task",
+    "quantity": 10,
+    "observedAt": "2026-12-09T04:33:18.172Z",
+    "completedAt": "2026-12-09T04:33:18.172Z",
+    "source": "verified_platform",
+    "title": ": Create Key Pair - 10 Tasks Completed",
+    "durationMinutes": 150,
+    "notes": "Verified on KodeKloud (43/50 total completed)"
+  },
+  {
     "id": "act-sync-track-create-key-pair-20-to-33",
     "courseId": "track-create-key-pair",
     "courseName": ": Create Key Pair",
