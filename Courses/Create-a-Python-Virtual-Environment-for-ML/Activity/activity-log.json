@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "act-sync-track-create-a-python-virtual-environment-for-ml-18-to-25",
+    "courseId": "track-create-a-python-virtual-environment-for-ml",
+    "courseName": ": Create a Python Virtual Environment for ML",
+    "activityType": "task",
+    "quantity": 7,
+    "observedAt": "2026-12-09T11:12:07.580Z",
+    "completedAt": "2026-12-09T11:12:07.580Z",
+    "source": "verified_platform",
+    "title": ": Create a Python Virtual Environment for ML - 7 Tasks Completed",
+    "durationMinutes": 105,
+    "notes": "Verified on KodeKloud (25/100 total completed)"
+  }
+]
