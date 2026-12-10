@@ -1,26 +1,26 @@
 {
-  "lastSyncedAt": "2026-12-09T11:22:12.271Z",
-  "totalTasksCompleted": 26,
-  "totalTasksAvailable": 250,
-  "totalPendingTasks": 224,
+  "lastSyncedAt": "2026-12-10T08:31:07.892Z",
+  "totalTasksCompleted": 31,
+  "totalTasksAvailable": 280,
+  "totalPendingTasks": 249,
   "totalLabsCompleted": 0,
   "totalQuestionsSolved": 0,
-  "totalStudyMinutes": 1380,
+  "totalStudyMinutes": 1455,
   "streak": {
-    "currentStreak": 1,
+    "currentStreak": 2,
     "longestStreak": 3,
     "activeToday": true,
-    "lastActiveDate": "2026-12-09"
+    "lastActiveDate": "2026-12-10"
   },
-  "activeCoursesCount": 3,
+  "activeCoursesCount": 4,
   "courses": [
     {
       "trackId": "track-100-days-of-mlops",
       "trackName": "100 Days of MLOps",
-      "completed": 26,
+      "completed": 31,
       "total": 100,
-      "pending": 74,
-      "percentage": 26,
+      "pending": 69,
+      "percentage": 31,
       "folder": "Courses/100-Days-of-MLOps"
     },
     {
@@ -40,6 +40,15 @@
       "pending": 50,
       "percentage": 0,
       "folder": "Courses/100-Days-of-Cloud-Azure"
+    },
+    {
+      "trackId": "track-cloud-azure",
+      "trackName": "Cloud (Azure)",
+      "completed": 0,
+      "total": 30,
+      "pending": 30,
+      "percentage": 0,
+      "folder": "Courses/Cloud-Azure"
     }
   ]
 }
