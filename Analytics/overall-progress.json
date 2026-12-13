@@ -1,26 +1,26 @@
 {
-  "lastSyncedAt": "2026-12-13T10:54:24.010Z",
-  "totalTasksCompleted": 32,
-  "totalTasksAvailable": 280,
-  "totalPendingTasks": 248,
+  "lastSyncedAt": "2026-12-13T12:52:02.272Z",
+  "totalTasksCompleted": 38,
+  "totalTasksAvailable": 285,
+  "totalPendingTasks": 247,
   "totalLabsCompleted": 0,
   "totalQuestionsSolved": 0,
-  "totalStudyMinutes": 1470,
+  "totalStudyMinutes": 1530,
   "streak": {
-    "currentStreak": 0,
+    "currentStreak": 1,
     "longestStreak": 3,
-    "activeToday": false,
-    "lastActiveDate": "2026-12-10"
+    "activeToday": true,
+    "lastActiveDate": "2026-12-13"
   },
-  "activeCoursesCount": 4,
+  "activeCoursesCount": 5,
   "courses": [
     {
       "trackId": "track-100-days-of-mlops",
       "trackName": "100 Days of MLOps",
-      "completed": 32,
+      "completed": 36,
       "total": 100,
-      "pending": 68,
-      "percentage": 32,
+      "pending": 64,
+      "percentage": 36,
       "folder": "Courses/100-Days-of-MLOps"
     },
     {
@@ -40,6 +40,15 @@
       "pending": 50,
       "percentage": 0,
       "folder": "Courses/100-Days-of-Cloud-Azure"
+    },
+    {
+      "trackId": "track-jenkins",
+      "trackName": "Jenkins",
+      "completed": 2,
+      "total": 5,
+      "pending": 3,
+      "percentage": 40,
+      "folder": "Courses/Jenkins"
     },
     {
       "trackId": "track-cloud-azure",
