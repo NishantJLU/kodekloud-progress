@@ -22,7 +22,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 
 | Course | Completed | Total | Pending | Progress | Status |
 | :--- | :---: | :---: | :---: | :--- | :---: |
-| [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/) | 34 | 100 | 66 | `████░░░░░░░░ 34%` | 🟡 In Progress |
+| [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/) | 36 | 100 | 64 | `████░░░░░░░░ 36%` | 🟡 In Progress |
 | [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/) | 0 | 100 | 100 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/) | 0 | 50 | 50 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**Jenkins**](./Courses/Jenkins/) | 2 | 5 | 3 | `█████░░░░░░░ 40%` | 🟡 In Progress |
@@ -34,20 +34,20 @@ Recorded from the Completed tab in KodeKloud Engineer.
 
 | Metric | Stat |
 | :--- | :--- |
-| **Total Tasks Completed** | **36** / 285 (12.6%) |
-| **Total Pending Tasks** | **249** |
+| **Total Tasks Completed** | **38** / 285 (13.3%) |
+| **Total Pending Tasks** | **247** |
 | **Hands-on Labs Completed** | **0** |
 | **Lessons & Topics Completed** | **0** |
-| **Total Learning Time** | **25h 0m** |
+| **Total Learning Time** | **25h 30m** |
 | **Current Learning Streak** | **🔥 1 day** (Longest: 3 days) |
 | **Active Courses Tracked** | **5** |
-| **Last Synchronized** | `Dec 13, 4:55 PM` |
+| **Last Synchronized** | `Dec 13, 6:13 PM` |
 
 ---
 
 ### 🧭 Course Navigation
 
-- [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/README.md) — 34 / 100 tasks completed (34%)
+- [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/README.md) — 36 / 100 tasks completed (36%)
 - [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/README.md) — 0 / 100 tasks completed (0%)
 - [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/README.md) — 0 / 50 tasks completed (0%)
 - [**Jenkins**](./Courses/Jenkins/README.md) — 2 / 5 tasks completed (40%)
@@ -60,10 +60,10 @@ Recorded from the Completed tab in KodeKloud Engineer.
 | Date | Type | Description | Duration |
 | :--- | :---: | :--- | :---: |
 | 2026-12-13 | `TASK` | 100 Days of MLOps - 2 Tasks Completed | 30m |
+| 2026-12-13 | `TASK` | 100 Days of MLOps - 2 Tasks Completed | 30m |
 | 2026-12-10 | `TASK` | 100 Days of MLOps - 1 Task Completed | 15m |
 | 2026-12-10 | `TASK` | 100 Days of MLOps - 1 Task Completed | 15m |
 | 2026-12-10 | `TASK` | 100 Days of MLOps - 4 Tasks Completed | 60m |
-| 2026-12-09 | `TASK` | 100 Days of MLOps - 1 Task Completed | 15m |
 
 ---
 
@@ -107,4 +107,4 @@ kodekloud-progress/
 ```
 
 ---
-*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 4:55 PM*
+*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 6:13 PM*
