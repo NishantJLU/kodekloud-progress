@@ -8,6 +8,7 @@ This journal records KodeKloud Engineer practice using KodeHub. Open the **Compl
 
 | Practice | Completed on |
 | --- | --- |
+| Docker (Level 1) | 2026-12-13 |
 | Linux (Level 4) | 2026-12-10 |
 | 100 Days of Cloud (AWS) | 2026-12-09 |
 | Git (Level 1) | 2026-12-05 |
@@ -37,9 +38,9 @@ Recorded from the Completed tab in KodeKloud Engineer.
 | **Hands-on Labs Completed** | **0** |
 | **Lessons & Topics Completed** | **0** |
 | **Total Learning Time** | **24h 30m** |
-| **Current Learning Streak** | **🔥 2 days** (Longest: 3 days) |
+| **Current Learning Streak** | **🔥 0 days** (Longest: 3 days) |
 | **Active Courses Tracked** | **4** |
-| **Last Synchronized** | `Dec 10, 6:57 PM` |
+| **Last Synchronized** | `Dec 13, 4:09 PM` |
 
 ---
 
@@ -104,4 +105,4 @@ kodekloud-progress/
 ```
 
 ---
-*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 10, 6:57 PM*
+*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 4:09 PM*
