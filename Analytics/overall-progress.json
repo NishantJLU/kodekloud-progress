@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-10T13:27:47.399Z",
+  "lastSyncedAt": "2026-12-13T10:39:05.546Z",
   "totalTasksCompleted": 32,
   "totalTasksAvailable": 280,
   "totalPendingTasks": 248,
@@ -7,9 +7,9 @@
   "totalQuestionsSolved": 0,
   "totalStudyMinutes": 1470,
   "streak": {
-    "currentStreak": 2,
+    "currentStreak": 0,
     "longestStreak": 3,
-    "activeToday": true,
+    "activeToday": false,
     "lastActiveDate": "2026-12-10"
   },
   "activeCoursesCount": 4,
