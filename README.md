@@ -27,6 +27,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 | [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/) | 0 | 50 | 50 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**Kubernetes**](./Courses/Kubernetes/) | 7 | 14 | 7 | `██████░░░░░░ 50%` | 🟡 In Progress |
 | [**Jenkins**](./Courses/Jenkins/) | 2 | 5 | 3 | `█████░░░░░░░ 40%` | 🟡 In Progress |
+| [**Deploy Pods in Kubernetes Cluster**](./Courses/Deploy-Pods-in-Kubernetes-Cluster/) | 7 | 14 | 7 | `██████░░░░░░ 50%` | 🟡 In Progress |
 
 ---
 
@@ -34,14 +35,14 @@ Recorded from the Completed tab in KodeKloud Engineer.
 
 | Metric | Stat |
 | :--- | :--- |
-| **Total Tasks Completed** | **45** / 269 (16.7%) |
-| **Total Pending Tasks** | **224** |
+| **Total Tasks Completed** | **52** / 283 (18.4%) |
+| **Total Pending Tasks** | **231** |
 | **Hands-on Labs Completed** | **0** |
 | **Lessons & Topics Completed** | **0** |
 | **Total Learning Time** | **19h 0m** |
 | **Current Learning Streak** | **🔥 1 day** (Longest: 3 days) |
-| **Active Courses Tracked** | **5** |
-| **Last Synchronized** | `Dec 13, 7:15 PM` |
+| **Active Courses Tracked** | **6** |
+| **Last Synchronized** | `Dec 13, 7:19 PM` |
 
 ---
 
@@ -52,6 +53,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 - [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/README.md) — 0 / 50 tasks completed (0%)
 - [**Kubernetes**](./Courses/Kubernetes/README.md) — 7 / 14 tasks completed (50%)
 - [**Jenkins**](./Courses/Jenkins/README.md) — 2 / 5 tasks completed (40%)
+- [**Deploy Pods in Kubernetes Cluster**](./Courses/Deploy-Pods-in-Kubernetes-Cluster/README.md) — 7 / 14 tasks completed (50%)
 
 ---
 
@@ -107,4 +109,4 @@ kodekloud-progress/
 ```
 
 ---
-*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 7:15 PM*
+*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 7:19 PM*
