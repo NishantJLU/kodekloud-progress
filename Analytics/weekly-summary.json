@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-13T13:26:01.326Z",
+  "generatedAt": "2026-12-13T13:33:25.642Z",
   "weeklySequence": [
     {
       "dateStr": "2026-12-07",
       "dayLetter": "M",
       "dayName": "Mon",
-      "tasks": 19,
+      "tasks": 6,
       "questions": 0,
       "labs": 0,
       "lessons": 0,
-      "durationMinutes": 285,
-      "totalActivities": 5,
+      "durationMinutes": 90,
+      "totalActivities": 4,
       "isToday": false
     },
     {
@@ -29,12 +29,12 @@
       "dateStr": "2026-12-09",
       "dayLetter": "W",
       "dayName": "Wed",
-      "tasks": 25,
+      "tasks": 8,
       "questions": 0,
       "labs": 0,
       "lessons": 0,
-      "durationMinutes": 375,
-      "totalActivities": 7,
+      "durationMinutes": 120,
+      "totalActivities": 5,
       "isToday": false
     },
     {
@@ -77,17 +77,17 @@
       "dateStr": "2026-12-13",
       "dayLetter": "S",
       "dayName": "Sun",
-      "tasks": 10,
+      "tasks": 7,
       "questions": 0,
       "labs": 0,
       "lessons": 0,
-      "durationMinutes": 150,
-      "totalActivities": 8,
+      "durationMinutes": 105,
+      "totalActivities": 5,
       "isToday": true
     }
   ],
-  "totalWeekTasks": 60,
+  "totalWeekTasks": 27,
   "totalWeekQuestions": 0,
   "totalWeekLabs": 0,
-  "totalWeekMinutes": 900
+  "totalWeekMinutes": 405
 }
