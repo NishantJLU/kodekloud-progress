@@ -1,11 +1,11 @@
 {
-  "lastSyncedAt": "2026-12-13T13:21:35.591Z",
-  "totalTasksCompleted": 49,
+  "lastSyncedAt": "2026-12-13T13:22:45.448Z",
+  "totalTasksCompleted": 50,
   "totalTasksAvailable": 283,
-  "totalPendingTasks": 234,
+  "totalPendingTasks": 233,
   "totalLabsCompleted": 0,
   "totalQuestionsSolved": 0,
-  "totalStudyMinutes": 1605,
+  "totalStudyMinutes": 1620,
   "streak": {
     "currentStreak": 1,
     "longestStreak": 3,
@@ -62,10 +62,10 @@
     {
       "trackId": "track-deploy-pods-in-kubernetes-cluster",
       "trackName": "Deploy Pods in Kubernetes Cluster",
-      "completed": 5,
+      "completed": 6,
       "total": 14,
-      "pending": 9,
-      "percentage": 35.7,
+      "pending": 8,
+      "percentage": 42.9,
       "folder": "Courses/Deploy-Pods-in-Kubernetes-Cluster"
     }
   ]
