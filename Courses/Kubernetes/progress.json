@@ -2,10 +2,10 @@
   "platform": "KodeKloud",
   "trackId": "track-kubernetes",
   "trackName": "Kubernetes",
-  "courseId": "64071c29b96f0ca872c7ae29",
-  "completedTasks": 3,
+  "courseId": "kubernetes",
+  "completedTasks": 4,
   "totalTasks": 14,
-  "pendingTasks": 11,
-  "completionPercentage": 21.4,
-  "lastSyncedAt": "2026-12-13T13:00:01.405Z"
+  "pendingTasks": 10,
+  "completionPercentage": 28.6,
+  "lastSyncedAt": "2026-12-13T13:14:14.168Z"
 }
