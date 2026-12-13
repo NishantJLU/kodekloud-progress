@@ -3,9 +3,9 @@
   "trackId": "track-kubernetes",
   "trackName": "Kubernetes",
   "courseId": "64071c29b96f0ca872c7ae29",
-  "completedTasks": 6,
+  "completedTasks": 7,
   "totalTasks": 14,
-  "pendingTasks": 8,
-  "completionPercentage": 42.9,
-  "lastSyncedAt": "2026-12-13T13:26:01.299Z"
+  "pendingTasks": 7,
+  "completionPercentage": 50,
+  "lastSyncedAt": "2026-12-13T13:40:17.363Z"
 }

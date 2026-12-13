@@ -25,7 +25,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 | [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/) | 36 | 100 | 64 | `████░░░░░░░░ 36%` | 🟡 In Progress |
 | [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/) | 0 | 100 | 100 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/) | 0 | 50 | 50 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
-| [**Kubernetes**](./Courses/Kubernetes/) | 6 | 14 | 8 | `█████░░░░░░░ 43%` | 🟡 In Progress |
+| [**Kubernetes**](./Courses/Kubernetes/) | 7 | 14 | 7 | `██████░░░░░░ 50%` | 🟡 In Progress |
 | [**Jenkins**](./Courses/Jenkins/) | 2 | 5 | 3 | `█████░░░░░░░ 40%` | 🟡 In Progress |
 
 ---
@@ -34,14 +34,14 @@ Recorded from the Completed tab in KodeKloud Engineer.
 
 | Metric | Stat |
 | :--- | :--- |
-| **Total Tasks Completed** | **44** / 269 (16.4%) |
-| **Total Pending Tasks** | **225** |
+| **Total Tasks Completed** | **45** / 269 (16.7%) |
+| **Total Pending Tasks** | **224** |
 | **Hands-on Labs Completed** | **0** |
 | **Lessons & Topics Completed** | **0** |
-| **Total Learning Time** | **18h 45m** |
+| **Total Learning Time** | **19h 0m** |
 | **Current Learning Streak** | **🔥 1 day** (Longest: 3 days) |
 | **Active Courses Tracked** | **5** |
-| **Last Synchronized** | `Dec 13, 7:03 PM` |
+| **Last Synchronized** | `Dec 13, 7:10 PM` |
 
 ---
 
@@ -50,7 +50,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 - [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/README.md) — 36 / 100 tasks completed (36%)
 - [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/README.md) — 0 / 100 tasks completed (0%)
 - [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/README.md) — 0 / 50 tasks completed (0%)
-- [**Kubernetes**](./Courses/Kubernetes/README.md) — 6 / 14 tasks completed (42.9%)
+- [**Kubernetes**](./Courses/Kubernetes/README.md) — 7 / 14 tasks completed (50%)
 - [**Jenkins**](./Courses/Jenkins/README.md) — 2 / 5 tasks completed (40%)
 
 ---
@@ -62,7 +62,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 | 2026-12-13 | `TASK` | Kubernetes - 1 Task Completed | 15m |
 | 2026-12-13 | `TASK` | Kubernetes - 1 Task Completed | 15m |
 | 2026-12-13 | `TASK` | Kubernetes - 1 Task Completed | 15m |
-| 2026-12-13 | `TASK` | 100 Days of MLOps - 2 Tasks Completed | 30m |
+| 2026-12-13 | `TASK` | Kubernetes - 1 Task Completed | 15m |
 | 2026-12-13 | `TASK` | 100 Days of MLOps - 2 Tasks Completed | 30m |
 
 ---
@@ -107,4 +107,4 @@ kodekloud-progress/
 ```
 
 ---
-*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 7:03 PM*
+*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 7:10 PM*
