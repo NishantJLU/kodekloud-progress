@@ -1,8 +1,8 @@
 {
-  "lastSyncedAt": "2026-12-13T12:52:02.272Z",
-  "totalTasksCompleted": 38,
-  "totalTasksAvailable": 285,
-  "totalPendingTasks": 247,
+  "lastSyncedAt": "2026-12-13T12:59:42.650Z",
+  "totalTasksCompleted": 41,
+  "totalTasksAvailable": 269,
+  "totalPendingTasks": 228,
   "totalLabsCompleted": 0,
   "totalQuestionsSolved": 0,
   "totalStudyMinutes": 1530,
@@ -42,6 +42,15 @@
       "folder": "Courses/100-Days-of-Cloud-Azure"
     },
     {
+      "trackId": "track-kubernetes",
+      "trackName": "Kubernetes",
+      "completed": 3,
+      "total": 14,
+      "pending": 11,
+      "percentage": 21.4,
+      "folder": "Courses/Kubernetes"
+    },
+    {
       "trackId": "track-jenkins",
       "trackName": "Jenkins",
       "completed": 2,
@@ -49,15 +58,6 @@
       "pending": 3,
       "percentage": 40,
       "folder": "Courses/Jenkins"
-    },
-    {
-      "trackId": "track-cloud-azure",
-      "trackName": "Cloud (Azure)",
-      "completed": 0,
-      "total": 30,
-      "pending": 30,
-      "percentage": 0,
-      "folder": "Courses/Cloud-Azure"
     }
   ]
 }

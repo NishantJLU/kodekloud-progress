@@ -25,8 +25,8 @@ Recorded from the Completed tab in KodeKloud Engineer.
 | [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/) | 36 | 100 | 64 | `████░░░░░░░░ 36%` | 🟡 In Progress |
 | [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/) | 0 | 100 | 100 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/) | 0 | 50 | 50 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
+| [**Kubernetes**](./Courses/Kubernetes/) | 3 | 14 | 11 | `███░░░░░░░░░ 21%` | 🟡 In Progress |
 | [**Jenkins**](./Courses/Jenkins/) | 2 | 5 | 3 | `█████░░░░░░░ 40%` | 🟡 In Progress |
-| [**Cloud (Azure)**](./Courses/Cloud-Azure/) | 0 | 30 | 30 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 
 ---
 
@@ -34,14 +34,14 @@ Recorded from the Completed tab in KodeKloud Engineer.
 
 | Metric | Stat |
 | :--- | :--- |
-| **Total Tasks Completed** | **38** / 285 (13.3%) |
-| **Total Pending Tasks** | **247** |
+| **Total Tasks Completed** | **41** / 269 (15.2%) |
+| **Total Pending Tasks** | **228** |
 | **Hands-on Labs Completed** | **0** |
 | **Lessons & Topics Completed** | **0** |
 | **Total Learning Time** | **25h 30m** |
 | **Current Learning Streak** | **🔥 1 day** (Longest: 3 days) |
 | **Active Courses Tracked** | **5** |
-| **Last Synchronized** | `Dec 13, 6:22 PM` |
+| **Last Synchronized** | `Dec 13, 6:29 PM` |
 
 ---
 
@@ -50,8 +50,8 @@ Recorded from the Completed tab in KodeKloud Engineer.
 - [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/README.md) — 36 / 100 tasks completed (36%)
 - [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/README.md) — 0 / 100 tasks completed (0%)
 - [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/README.md) — 0 / 50 tasks completed (0%)
+- [**Kubernetes**](./Courses/Kubernetes/README.md) — 3 / 14 tasks completed (21.4%)
 - [**Jenkins**](./Courses/Jenkins/README.md) — 2 / 5 tasks completed (40%)
-- [**Cloud (Azure)**](./Courses/Cloud-Azure/README.md) — 0 / 30 tasks completed (0%)
 
 ---
 
@@ -107,4 +107,4 @@ kodekloud-progress/
 ```
 
 ---
-*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 6:22 PM*
+*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 6:29 PM*
