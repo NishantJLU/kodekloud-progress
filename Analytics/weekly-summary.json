@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:27:47.399Z",
+  "generatedAt": "2026-12-13T10:39:05.546Z",
   "weeklySequence": [
     {
       "dateStr": "2026-12-07",
@@ -47,7 +47,7 @@
       "lessons": 0,
       "durationMinutes": 90,
       "totalActivities": 3,
-      "isToday": true
+      "isToday": false
     },
     {
       "dateStr": "2026-12-11",
@@ -83,7 +83,7 @@
       "lessons": 0,
       "durationMinutes": 0,
       "totalActivities": 0,
-      "isToday": false
+      "isToday": true
     }
   ],
   "totalWeekTasks": 50,
