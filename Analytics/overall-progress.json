@@ -1,8 +1,8 @@
 {
-  "lastSyncedAt": "2026-12-13T13:08:53.217Z",
-  "totalTasksCompleted": 41,
-  "totalTasksAvailable": 269,
-  "totalPendingTasks": 228,
+  "lastSyncedAt": "2026-12-13T13:12:38.038Z",
+  "totalTasksCompleted": 44,
+  "totalTasksAvailable": 283,
+  "totalPendingTasks": 239,
   "totalLabsCompleted": 0,
   "totalQuestionsSolved": 0,
   "totalStudyMinutes": 1530,
@@ -12,7 +12,7 @@
     "activeToday": true,
     "lastActiveDate": "2026-12-13"
   },
-  "activeCoursesCount": 5,
+  "activeCoursesCount": 6,
   "courses": [
     {
       "trackId": "track-100-days-of-mlops",
@@ -58,6 +58,15 @@
       "pending": 3,
       "percentage": 40,
       "folder": "Courses/Jenkins"
+    },
+    {
+      "trackId": "track-deploy-pods-in-kubernetes-cluster",
+      "trackName": "Deploy Pods in Kubernetes Cluster",
+      "completed": 3,
+      "total": 14,
+      "pending": 11,
+      "percentage": 21.4,
+      "folder": "Courses/Deploy-Pods-in-Kubernetes-Cluster"
     }
   ]
 }
