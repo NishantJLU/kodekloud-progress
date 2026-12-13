@@ -27,7 +27,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 | [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/) | 0 | 50 | 50 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**Kubernetes**](./Courses/Kubernetes/) | 4 | 14 | 10 | `███░░░░░░░░░ 29%` | 🟡 In Progress |
 | [**Jenkins**](./Courses/Jenkins/) | 2 | 5 | 3 | `█████░░░░░░░ 40%` | 🟡 In Progress |
-| [**Deploy Pods in Kubernetes Cluster**](./Courses/Deploy-Pods-in-Kubernetes-Cluster/) | 3 | 14 | 11 | `███░░░░░░░░░ 21%` | 🟡 In Progress |
+| [**Deploy Pods in Kubernetes Cluster**](./Courses/Deploy-Pods-in-Kubernetes-Cluster/) | 4 | 14 | 10 | `███░░░░░░░░░ 29%` | 🟡 In Progress |
 
 ---
 
@@ -35,14 +35,14 @@ Recorded from the Completed tab in KodeKloud Engineer.
 
 | Metric | Stat |
 | :--- | :--- |
-| **Total Tasks Completed** | **45** / 283 (15.9%) |
-| **Total Pending Tasks** | **238** |
+| **Total Tasks Completed** | **46** / 283 (16.3%) |
+| **Total Pending Tasks** | **237** |
 | **Hands-on Labs Completed** | **0** |
 | **Lessons & Topics Completed** | **0** |
-| **Total Learning Time** | **25h 45m** |
+| **Total Learning Time** | **26h 0m** |
 | **Current Learning Streak** | **🔥 1 day** (Longest: 3 days) |
 | **Active Courses Tracked** | **6** |
-| **Last Synchronized** | `Dec 13, 6:45 PM` |
+| **Last Synchronized** | `Dec 13, 6:47 PM` |
 
 ---
 
@@ -53,7 +53,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 - [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/README.md) — 0 / 50 tasks completed (0%)
 - [**Kubernetes**](./Courses/Kubernetes/README.md) — 4 / 14 tasks completed (28.6%)
 - [**Jenkins**](./Courses/Jenkins/README.md) — 2 / 5 tasks completed (40%)
-- [**Deploy Pods in Kubernetes Cluster**](./Courses/Deploy-Pods-in-Kubernetes-Cluster/README.md) — 3 / 14 tasks completed (21.4%)
+- [**Deploy Pods in Kubernetes Cluster**](./Courses/Deploy-Pods-in-Kubernetes-Cluster/README.md) — 4 / 14 tasks completed (28.6%)
 
 ---
 
@@ -61,10 +61,10 @@ Recorded from the Completed tab in KodeKloud Engineer.
 
 | Date | Type | Description | Duration |
 | :--- | :---: | :--- | :---: |
+| 2026-12-13 | `TASK` | Deploy Pods in Kubernetes Cluster - 1 Task Completed | 15m |
 | 2026-12-13 | `TASK` | Kubernetes - 1 Task Completed | 15m |
 | 2026-12-13 | `TASK` | 100 Days of MLOps - 2 Tasks Completed | 30m |
 | 2026-12-13 | `TASK` | 100 Days of MLOps - 2 Tasks Completed | 30m |
-| 2026-12-10 | `TASK` | 100 Days of MLOps - 1 Task Completed | 15m |
 | 2026-12-10 | `TASK` | 100 Days of MLOps - 1 Task Completed | 15m |
 
 ---
@@ -109,4 +109,4 @@ kodekloud-progress/
 ```
 
 ---
-*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 6:45 PM*
+*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 13, 6:47 PM*
