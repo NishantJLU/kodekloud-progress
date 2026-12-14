@@ -1,11 +1,11 @@
 {
-  "lastSyncedAt": "2026-12-14T19:31:49.249Z",
-  "totalTasksCompleted": 60,
+  "lastSyncedAt": "2026-12-14T19:33:30.126Z",
+  "totalTasksCompleted": 61,
   "totalTasksAvailable": 283,
-  "totalPendingTasks": 223,
+  "totalPendingTasks": 222,
   "totalLabsCompleted": 0,
   "totalQuestionsSolved": 0,
-  "totalStudyMinutes": 1260,
+  "totalStudyMinutes": 1275,
   "streak": {
     "currentStreak": 1,
     "longestStreak": 3,
@@ -44,10 +44,10 @@
     {
       "trackId": "track-kubernetes",
       "trackName": "Kubernetes",
-      "completed": 11,
+      "completed": 12,
       "total": 14,
-      "pending": 3,
-      "percentage": 78.6,
+      "pending": 2,
+      "percentage": 85.7,
       "folder": "Courses/Kubernetes"
     },
     {
