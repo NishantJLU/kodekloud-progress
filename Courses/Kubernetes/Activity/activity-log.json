@@ -1,5 +1,18 @@
 [
   {
+    "id": "act-sync-track-kubernetes-12-to-13",
+    "courseId": "track-kubernetes",
+    "courseName": "Kubernetes",
+    "activityType": "task",
+    "quantity": 1,
+    "observedAt": "2026-12-14T19:42:51.393Z",
+    "completedAt": "2026-12-14T19:42:51.393Z",
+    "source": "verified_platform",
+    "title": "Kubernetes - 1 Task Completed",
+    "durationMinutes": 15,
+    "notes": "Verified on KodeKloud (13/14 total completed)"
+  },
+  {
     "id": "act-sync-track-kubernetes-11-to-12",
     "courseId": "track-kubernetes",
     "courseName": "Kubernetes",
