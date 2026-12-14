@@ -3,9 +3,9 @@
   "trackId": "track-deploy-pods-in-kubernetes-cluster",
   "trackName": "Deploy Pods in Kubernetes Cluster",
   "courseId": "64071c29b96f0ca872c7ae29",
-  "completedTasks": 11,
+  "completedTasks": 12,
   "totalTasks": 14,
-  "pendingTasks": 3,
-  "completionPercentage": 78.6,
-  "lastSyncedAt": "2026-12-14T19:31:49.219Z"
+  "pendingTasks": 2,
+  "completionPercentage": 85.7,
+  "lastSyncedAt": "2026-12-14T19:33:34.423Z"
 }

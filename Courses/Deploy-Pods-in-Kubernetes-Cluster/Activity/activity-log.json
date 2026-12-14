@@ -1,5 +1,18 @@
 [
   {
+    "id": "act-sync-track-deploy-pods-in-kubernetes-cluster-11-to-12",
+    "courseId": "track-deploy-pods-in-kubernetes-cluster",
+    "courseName": "Deploy Pods in Kubernetes Cluster",
+    "activityType": "task",
+    "quantity": 1,
+    "observedAt": "2026-12-14T19:33:34.423Z",
+    "completedAt": "2026-12-14T19:33:34.423Z",
+    "source": "verified_platform",
+    "title": "Deploy Pods in Kubernetes Cluster - 1 Task Completed",
+    "durationMinutes": 15,
+    "notes": "Verified on KodeKloud (12/14 total completed)"
+  },
+  {
     "id": "act-sync-track-deploy-pods-in-kubernetes-cluster-10-to-11",
     "courseId": "track-deploy-pods-in-kubernetes-cluster",
     "courseName": "Deploy Pods in Kubernetes Cluster",

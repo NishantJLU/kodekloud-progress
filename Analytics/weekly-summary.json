@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:33:30.126Z",
+  "generatedAt": "2026-12-14T19:33:35.870Z",
   "weeklySequence": [
     {
       "dateStr": "2026-12-14",
@@ -17,12 +17,12 @@
       "dateStr": "2026-12-15",
       "dayLetter": "T",
       "dayName": "Tue",
-      "tasks": 4,
+      "tasks": 5,
       "questions": 0,
       "labs": 0,
       "lessons": 0,
-      "durationMinutes": 60,
-      "totalActivities": 4,
+      "durationMinutes": 75,
+      "totalActivities": 5,
       "isToday": true
     },
     {
@@ -86,8 +86,8 @@
       "isToday": false
     }
   ],
-  "totalWeekTasks": 4,
+  "totalWeekTasks": 5,
   "totalWeekQuestions": 0,
   "totalWeekLabs": 0,
-  "totalWeekMinutes": 60
+  "totalWeekMinutes": 75
 }
