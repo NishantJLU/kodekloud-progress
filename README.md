@@ -25,7 +25,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 | [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/) | 36 | 100 | 64 | `████░░░░░░░░ 36%` | 🟡 In Progress |
 | [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/) | 0 | 100 | 100 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
 | [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/) | 0 | 50 | 50 | `░░░░░░░░░░░░ 0%` | ⚪ Not Started |
-| [**Kubernetes**](./Courses/Kubernetes/) | 10 | 14 | 4 | `█████████░░░ 71%` | 🟡 In Progress |
+| [**Kubernetes**](./Courses/Kubernetes/) | 11 | 14 | 3 | `█████████░░░ 79%` | 🟡 In Progress |
 | [**Jenkins**](./Courses/Jenkins/) | 2 | 5 | 3 | `█████░░░░░░░ 40%` | 🟡 In Progress |
 | [**Deploy Pods in Kubernetes Cluster**](./Courses/Deploy-Pods-in-Kubernetes-Cluster/) | 10 | 14 | 4 | `█████████░░░ 71%` | 🟡 In Progress |
 
@@ -35,14 +35,14 @@ Recorded from the Completed tab in KodeKloud Engineer.
 
 | Metric | Stat |
 | :--- | :--- |
-| **Total Tasks Completed** | **58** / 283 (20.5%) |
-| **Total Pending Tasks** | **225** |
+| **Total Tasks Completed** | **59** / 283 (20.8%) |
+| **Total Pending Tasks** | **224** |
 | **Hands-on Labs Completed** | **0** |
 | **Lessons & Topics Completed** | **0** |
-| **Total Learning Time** | **20h 30m** |
+| **Total Learning Time** | **20h 45m** |
 | **Current Learning Streak** | **🔥 1 day** (Longest: 3 days) |
 | **Active Courses Tracked** | **6** |
-| **Last Synchronized** | `Dec 15, 12:53 AM` |
+| **Last Synchronized** | `Dec 15, 12:56 AM` |
 
 ---
 
@@ -51,7 +51,7 @@ Recorded from the Completed tab in KodeKloud Engineer.
 - [**100 Days of MLOps**](./Courses/100-Days-of-MLOps/README.md) — 36 / 100 tasks completed (36%)
 - [**100 Days of DevOps**](./Courses/100-Days-of-DevOps/README.md) — 0 / 100 tasks completed (0%)
 - [**100 Days of Cloud (Azure)**](./Courses/100-Days-of-Cloud-Azure/README.md) — 0 / 50 tasks completed (0%)
-- [**Kubernetes**](./Courses/Kubernetes/README.md) — 10 / 14 tasks completed (71.4%)
+- [**Kubernetes**](./Courses/Kubernetes/README.md) — 11 / 14 tasks completed (78.6%)
 - [**Jenkins**](./Courses/Jenkins/README.md) — 2 / 5 tasks completed (40%)
 - [**Deploy Pods in Kubernetes Cluster**](./Courses/Deploy-Pods-in-Kubernetes-Cluster/README.md) — 10 / 14 tasks completed (71.4%)
 
@@ -61,11 +61,11 @@ Recorded from the Completed tab in KodeKloud Engineer.
 
 | Date | Type | Description | Duration |
 | :--- | :---: | :--- | :---: |
+| 2026-12-14 | `TASK` | Kubernetes - 1 Task Completed | 15m |
 | 2026-12-14 | `TASK` | Deploy Pods in Kubernetes Cluster - 1 Task Completed | 15m |
 | 2026-12-13 | `TASK` | Kubernetes - 1 Task Completed | 15m |
 | 2026-12-13 | `TASK` | Deploy Pods in Kubernetes Cluster - 1 Task Completed | 15m |
 | 2026-12-13 | `TASK` | Kubernetes - 1 Task Completed | 15m |
-| 2026-12-13 | `TASK` | Deploy Pods in Kubernetes Cluster - 1 Task Completed | 15m |
 
 ---
 
@@ -109,4 +109,4 @@ kodekloud-progress/
 ```
 
 ---
-*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 15, 12:53 AM*
+*Generated automatically by [KodeHub Extension](https://github.com/NishantJLU/kodehub) · Dec 15, 12:56 AM*
